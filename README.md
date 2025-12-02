@@ -1,28 +1,28 @@
-# AGENTIK
-## Artificial Life Simulation Platform
+# POKEWORLD
+## Digital Creature Simulator
 
-**Agentik** is a sophisticated artificial life simulation platform where autonomous agents think, act, and evolve in real-time. Built for researchers, developers, and anyone fascinated by emergent behavior and artificial intelligence.
+**Pokeworld** is a digital creature simulation platform where autonomous creatures think, explore, and evolve on their own. Inspired by the classic 2D Pokemon era, watch creatures roam, interact, and develop behaviors in a vibrant world.
 
-## 🎯 Features
+## Features
 
-### Multi-Agent Intelligence
-Every creature has a programmable brain made of decision nodes. Watch them think, decide, and adapt in real-time as they navigate complex environments.
+### Wild Encounters
+Each creature thinks for itself and makes its own decisions. Watch them explore, interact, and respond to their environment in real-time.
 
-### Emergent Behavior  
-Simple rules create complex behaviors that emerge naturally. See creatures develop strategies, form groups, and solve problems we never programmed.
+### Evolution
+Creatures grow, change, and develop new behaviors over time. See how they adapt and evolve as they experience the world.
 
-### Evolution Ready
-Built for studying how artificial life adapts and evolves. Researchers use this to understand adaptation, survival, and intelligence emergence.
+### Your Journey
+Add creatures and shape the world however you like. Create your own digital ecosystem and watch it come to life.
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **Backend**: Node.js + Express
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
 - **Simulation Engine**: Phaser 3 + TypeScript
 - **Build Tools**: Vite
-- **Architecture**: Component-based with iframe embedding
+- **Art Style**: Pixel art / Retro Pokemon aesthetic
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 - Node.js (v16 or higher)
@@ -31,8 +31,8 @@ Built for studying how artificial life adapts and evolves. Researchers use this 
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/Grok-chain/agentik.git
-cd agentik
+git clone https://github.com/white-roz3/pokeworld.git
+cd pokeworld
 
 # Install main dependencies
 npm install
@@ -46,14 +46,12 @@ cd ..
 npm run build
 ```
 
-## 🎮 Running the Application
+## Running the Application
 
 ### Development Mode
 ```bash
 # Start the server
 npm start
-# or
-node server.js
 
 # Open your browser
 http://localhost:5001
@@ -70,13 +68,12 @@ cd ..
 node server.js
 ```
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
-agentik/
+pokeworld/
 ├── server.js              # Main Node.js/Express server
 ├── package.json           # Server dependencies
-├── .env                   # Environment configuration
 ├── agentik/               # Phaser simulation app
 │   ├── src/               # TypeScript source code
 │   │   ├── main.ts        # Entry point
@@ -87,83 +84,44 @@ agentik/
 └── README.md              # This file
 ```
 
-## 🎨 Visual Features
+## Visual Features
 
-- **Animated ASCII Logos**: Two alternating logo styles with smooth transitions
-- **Scrollable Interface**: Professional introduction section with feature cards
-- **Responsive Design**: Optimized for desktop, tablet, and mobile
-- **Terminal Aesthetic**: Green-on-black cyberpunk theme
-- **Real-time Statistics**: Live agent counting and progress visualization
+- **Pokemon-Inspired Design**: Bright, colorful retro aesthetic
+- **Animated Sprites**: SVG pixel art creatures with animations
+- **Sky & Clouds Background**: Peaceful outdoor environment
+- **Responsive Design**: Works on desktop, tablet, and mobile
+- **Retro UI**: Press Start 2P font, pixel borders, classic RPG dialog boxes
 
-## 🤖 Simulation Features
+## Simulation Features
 
-- **15 Autonomous Agents**: Colorful agents with individual AI brains
-- **Social Behavior**: Agents interact, communicate, and form relationships  
-- **Emergent Patterns**: Complex behaviors arising from simple rules
-- **Real-time Visualization**: Smooth 60fps simulation with Phaser 3
-- **Interactive Controls**: View modes, brush tools, and simulation controls
-- **Mobile Support**: Touch controls with pinch-to-zoom and drag-to-pan
+- **Autonomous Creatures**: Each creature has its own AI brain
+- **Social Behavior**: Creatures interact and form relationships
+- **Emergent Patterns**: Complex behaviors from simple rules
+- **Real-time Visualization**: Smooth 60fps with Phaser 3
+- **Interactive Controls**: View modes and simulation controls
 
-## 🔧 Configuration
+## Configuration
 
-Create a `.env` file in the root directory:
+The server runs on port 5001 by default:
 
 ```bash
 # Server Configuration
 PORT=5001
-NODE_ENV=development
-HOST=0.0.0.0
-
-# Application Settings
-APP_NAME=Agentik
-MAX_AGENTS=15
-SIMULATION_FPS=60
-CANVAS_WIDTH=800
-CANVAS_HEIGHT=600
-DEBUG=true
 ```
 
-## 🚢 Deployment
+## Deployment
 
 ### Local Network Access
-The server runs on `0.0.0.0:5001`, making it accessible to other devices on your local network.
+The server runs on `0.0.0.0:5001`, accessible to other devices on your local network.
 
 ### Production Deployment
 1. Build the simulation: `cd agentik && npm run build`
-2. Set environment variables as needed
-3. Run with a process manager like PM2: `pm2 start server.js`
+2. Run with a process manager like PM2: `pm2 start server.js`
 
-## 🤝 Contributing
+## License
 
-This is a research and educational project. Contributions are welcome for:
-- New agent behaviors and AI algorithms
-- Performance optimizations
-- Mobile experience improvements
-- Documentation and examples
-
-## 📄 License
-
-This project is for educational and research purposes. Please respect any third-party assets and libraries used.
-
-## 🔬 Research Applications
-
-Agentik has been designed for studying:
-- Artificial life and emergent behavior
-- Multi-agent systems and swarm intelligence  
-- Evolutionary algorithms and adaptation
-- Social dynamics in artificial populations
-- Real-time decision making in autonomous systems
-
-## 🎯 Future Roadmap
-
-- [ ] Genetic algorithms for agent evolution
-- [ ] More complex environmental interactions
-- [ ] Agent memory and learning systems
-- [ ] Multi-species ecosystems
-- [ ] Data export for research analysis
-- [ ] WebGL performance optimizations
+MIT License
 
 ---
 
-**Built with ❤️ for the artificial life research community**
-
+**Gotta Simulate 'Em All!**
